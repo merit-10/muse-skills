@@ -1,0 +1,5 @@
+name: "doc_coauthoring"
+title: "Doc Co-Authoring"
+description: "Guide the user through a three stage workflow for co-authoring documentation, proposals, specs and decision docs, ending with fresh reader testing."
+category: "Writing"
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: "cro"
+title: "Conversion Rate Optimization (CRO)"
+description: "Analyze marketing pages and forms to find the changes most likely to raise conversion, ranked as quick wins, high impact changes and test ideas."
+category: "Business"
+include_in_prompt: true

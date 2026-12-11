@@ -1,0 +1,5 @@
+name: "theme_factory"
+title: "Theme Factory"
+description: "Style slides, documents, reports and HTML pages with one of 10 preset color and font themes, or a custom theme built for the brief, after the user chooses from a visual showcase."
+category: "Creation"
+include_in_prompt: true

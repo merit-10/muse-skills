@@ -1,0 +1,5 @@
+name: "xlsx"
+title: "XLSX Creation and Editing"
+description: "Create, edit, clean and analyze spreadsheet files with formulas that recalculate correctly, professional formatting and verified values."
+category: "Work and knowledge"
+include_in_prompt: true

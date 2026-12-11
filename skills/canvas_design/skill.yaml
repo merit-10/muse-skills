@@ -1,0 +1,5 @@
+name: "canvas_design"
+title: "Canvas Design"
+description: "Create original visual art, posters and static design pieces as PNG or PDF files by first writing a design philosophy, then expressing it on canvas with bundled fonts and a refinement pass."
+category: "Creation"
+include_in_prompt: true

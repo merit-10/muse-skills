@@ -1,0 +1,5 @@
+name: "docx"
+title: "DOCX Creation and Editing"
+description: "Create, read, edit and validate Word .docx and .dotx documents, including tracked changes, comments, templates and polished formatting."
+category: "Work and knowledge"
+include_in_prompt: true

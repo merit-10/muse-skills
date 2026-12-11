@@ -1,0 +1,5 @@
+name: "emails"
+title: "Email Sequence Design"
+description: "Create or improve automated email sequences such as welcome, onboarding, nurture and win-back flows, with one job per email and copy that earns the next open."
+category: "Communication"
+include_in_prompt: true

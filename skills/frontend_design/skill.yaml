@@ -1,0 +1,5 @@
+name: "frontend_design"
+title: "Frontend Design"
+description: "Create distinctive, intentional visual design when building new UI or reshaping an existing one, with deliberate aesthetic direction and typography that avoids templated defaults."
+category: "Creation"
+include_in_prompt: true
